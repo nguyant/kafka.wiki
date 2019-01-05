@@ -1,3 +1,3 @@
-# Docunentation
+# Documentation
 
 # Process
